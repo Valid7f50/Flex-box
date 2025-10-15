@@ -1,0 +1,13 @@
+body{
+  margin: 0;
+}
+.header {
+  text-align: center;
+  font-family: roboto, arial;
+  font-weight: bold;
+  font-size: 30px;
+}
+.flex {
+  display: flex;
+  flex-direction: row;
+}
